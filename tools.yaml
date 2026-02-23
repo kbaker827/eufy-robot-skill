@@ -1,0 +1,85 @@
+tools:
+  start_vacuum:
+    description: Start the Eufy robot vacuum cleaning
+    parameters: {}
+    examples:
+      - "Start the vacuum"
+      - "Start cleaning"
+      - "Begin vacuuming"
+      - "Start the robot"
+    handler: eufy_robot.start_vacuum
+
+  stop_vacuum:
+    description: Stop the Eufy robot vacuum
+    parameters: {}
+    examples:
+      - "Stop the vacuum"
+      - "Stop cleaning"
+      - "Turn off the vacuum"
+    handler: eufy_robot.stop_vacuum
+
+  pause_vacuum:
+    description: Pause the Eufy robot vacuum
+    parameters: {}
+    examples:
+      - "Pause the vacuum"
+      - "Pause cleaning"
+    handler: eufy_robot.pause_vacuum
+
+  dock_vacuum:
+    description: Send the Eufy robot vacuum back to its charging dock
+    parameters: {}
+    examples:
+      - "Send vacuum home"
+      - "Return to dock"
+      - "Go to charging station"
+      - "Dock the vacuum"
+    handler: eufy_robot.dock_vacuum
+
+  get_vacuum_status:
+    description: Get the current status of the Eufy robot vacuum (battery, state, etc.)
+    parameters: {}
+    examples:
+      - "What's the vacuum status?"
+      - "Check the robot vacuum"
+      - "Battery level"
+      - "Where is the vacuum?"
+      - "Is the vacuum charging?"
+    handler: eufy_robot.get_vacuum_status
+
+  find_vacuum:
+    description: Play a sound on the Eufy vacuum to help locate it
+    parameters: {}
+    examples:
+      - "Find my vacuum"
+      - "Where is the robot?"
+      - "Locate the vacuum"
+      - "Play sound on vacuum"
+    handler: eufy_robot.find_vacuum
+
+  set_cleaning_mode:
+    description: Set the cleaning mode of the Eufy vacuum
+    parameters:
+      mode:
+        type: string
+        description: Cleaning mode (auto, spot, edge, single_room)
+        required: true
+    examples:
+      - "Set vacuum to spot mode"
+      - "Change mode to edge cleaning"
+      - "Use auto mode"
+    handler: eufy_robot.set_cleaning_mode
+
+  set_suction_power:
+    description: Set the suction power level of the Eufy vacuum
+    parameters:
+      power:
+        type: string
+        description: Suction power (low, medium, high, max)
+        required: true
+    examples:
+      - "Set suction to high"
+      - "Increase vacuum power"
+      - "Use max suction"
+      - "Set power to low"
+    handler: eufy_robot.set_suction

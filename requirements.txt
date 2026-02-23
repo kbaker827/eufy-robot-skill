@@ -1,0 +1,1 @@
+eufy-robovac>=0.1.0

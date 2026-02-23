@@ -1,0 +1,36 @@
+{
+  "name": "eufy-robot",
+  "version": "1.0.0",
+  "description": "Control Eufy RoboVac robot vacuums",
+  "author": "Claw Assistant",
+  "tags": ["eufy", "robot", "vacuum", "smart-home", "iot", "cleaning"],
+  "tools": [
+    "start_vacuum",
+    "stop_vacuum", 
+    "pause_vacuum",
+    "dock_vacuum",
+    "get_vacuum_status",
+    "find_vacuum",
+    "set_cleaning_mode"
+  ],
+  "config": {
+    "email": {
+      "type": "string",
+      "description": "Eufy app email address",
+      "required": true
+    },
+    "password": {
+      "type": "string",
+      "description": "Eufy app password",
+      "required": true
+    },
+    "device_id": {
+      "type": "string",
+      "description": "Eufy vacuum device ID (optional, will use first found if not set)",
+      "required": false
+    }
+  },
+  "dependencies": {
+    "pip": ["eufy-robovac"]
+  }
+}
